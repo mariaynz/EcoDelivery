@@ -1,0 +1,9 @@
+
+
+sucursal:: Norte
+  Transporte: Dron-123 | Carga actual: 0.0 kg | Tarifa: $0.0 | Disponible: true
+  Transporte: Furgoneta-123 | Carga actual: 0.0 kg | Tarifa: $50.12 | Disponible: true
+  Transporte: bici-123 | Carga actual: 0.0 kg | Tarifa: $0.0 | Disponible: true
+
+incidencias: 
+  [!] ERROR: No se encontró el archivo pedidos.txt
